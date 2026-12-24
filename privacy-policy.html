@@ -1,20 +1,20 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ScanSpend Privacy Policy</title><style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px;color:#1a1a1a}h1{color:#00796B}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #ddd;padding:6px;text-align:left;vertical-align:top}@media(prefers-color-scheme:dark){body{background:#111;color:#eee}td,th{border-color:#444}}</style></head><body>
 <h1>ScanSpend Privacy Policy</h1>
-<p>Last updated: December 23, 2026</p>
+<p>Last updated: December 24, 2026</p>
 <p>ScanSpend is made by MikaaaSS (&quot;we&quot;). This policy explains what happens to your information when you use the ScanSpend app.</p>
 <h2>The short version</h2>
 <ul>
 <li>Your expenses, receipts, categories, budgets and notes are stored only on your device. We have no servers and no user accounts, and we never receive your financial data.</li>
-<li>The app shows ads from Google AdMob, which collects device data for ads. You choose whether those ads are personalised. Your financial data is never shared with AdMob.</li>
+<li>The app shows ads from Google AdMob, which collects device data for ads. Ads are personalised only if you agree. Your financial data is never shared with AdMob.</li>
 <li>Backups go only to your own iCloud or Google Drive, or to a file you export.</li>
 </ul>
 <h2>Data stored on your device</h2>
 <p>ScanSpend keeps everything you enter on your device, in the app&#39;s private storage:</p>
 <ul>
 <li>transactions, amounts, dates, notes, categories, accounts, budgets, debts and recurring items</li>
-<li>payee names and account details read from payment QR codes you scan</li>
-<li>receipt photos you choose to keep, and the text read from them</li>
+<li>payee names and account details read from payment QR codes you scan, and payment details read from pictures you share to ScanSpend</li>
+<li>receipt photos you choose to keep, and the text read from them; for the last 20 shared pictures you logged, their address on the phone and a fingerprint, so an old share is not logged twice</li>
 <li>your settings, passcode setting and premium status</li>
 </ul>
 <p>Receipt text is read on your device. Photos and camera images are not uploaded anywhere.</p>
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td>Google User Messaging Platform</td>
-<td>First launch and when you change ad choices</td>
+<td>Each launch of the free version, and when you change ad choices</td>
 <td>Data needed to ask for and record your consent</td>
 </tr>
 <tr>
@@ -52,14 +52,19 @@
 <td>Only the currency code asked for</td>
 </tr>
 <tr>
-<td>VietQR (api.vietqr.io, cdn.vietqr.io)</td>
-<td>Loading the Vietnamese bank list and bank logos</td>
+<td>VietQR (cdn.vietqr.io)</td>
+<td>Loading Vietnamese bank logos</td>
 <td>No personal data</td>
 </tr>
 <tr>
+<td>Google ML Kit (Android)</td>
+<td>When ScanSpend reads a QR code, receipt or shared payment picture</td>
+<td>Device and app information, an installation identifier and performance data, which Google uses for diagnostics and usage analytics. Text is read on your device</td>
+</tr>
+<tr>
 <td>VietQR payment link (dl.vietqr.io)</td>
-<td>Only when you tap Pay for a Vietnamese bank QR</td>
-<td>The payee&#39;s bank, account number, amount and transfer note from the QR you scanned, so your bank app opens pre-filled</td>
+<td>Only when you tap Pay, or open the payment app again, for a Vietnamese bank QR</td>
+<td>The payee&#39;s bank, account number and name (if the QR has one), the amount, and the transfer note, including any note you typed, so your bank app opens pre-filled. VietQR.io keeps a log and shows a short ad first. You can turn this off in Settings</td>
 </tr>
 <tr>
 <td>Apple App Store / Google Play</td>
@@ -69,18 +74,18 @@
 </tbody></table>
 <p>When you tap Pay, ScanSpend opens your bank or wallet app. What happens there is between you and that app.</p>
 <h2>Advertising</h2>
-<p>The free version shows ads from Google AdMob. Google may collect device identifiers, IP address, approximate location and ad interaction data to show and measure ads, as described in Google&#39;s policy: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<p>The free version shows ads from Google AdMob. Google may collect device identifiers, IP address, approximate location, app and ad interactions, and crash and performance data to show and measure ads and prevent fraud, as described in Google&#39;s policy: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
 <ul>
-<li>On first launch you are asked for consent where the law requires it (for example in the EEA and UK). No ad loads before you answer.</li>
+<li>On first launch you are asked for consent where the law requires it (for example in the EEA and UK). No ad loads before you answer. On Android elsewhere, including Vietnam, you only get ads that are not personalised.</li>
 <li>On iOS, the app asks permission before it can use your advertising identifier for tracking. If you decline, ads are not personalised.</li>
 <li>Where consent is required, you can change your ad choices at any time in Settings → Ad privacy options.</li>
 <li>Premium removes ads.</li>
 </ul>
-<p>ScanSpend never passes your expenses, receipts, QR contents or any financial data to AdMob or any other ad or analytics company. The app contains no analytics SDKs.</p>
+<p>ScanSpend never passes your expenses, receipts, QR contents or any financial data to AdMob or any other ad or analytics company. The app has no analytics service of its own.</p>
 <h2>Permissions</h2>
 <ul>
 <li><strong>Camera:</strong> to scan QR codes and receipts.</li>
-<li><strong>Photos:</strong> only the photo you pick, to read a QR code or receipt. When your bank cannot be filled in for you, the app saves a picture of the payment QR code so the bank can read it. On Android it is deleted after you say whether you paid; on iPhone you can delete it from Photos.</li>
+<li><strong>Photos:</strong> only the photo you pick, or a picture you share to ScanSpend from another app, to read a QR code, receipt or payment confirmation. A picture recognised as a payment confirmation is not kept; one treated as a receipt is handled like any receipt photo. When your bank cannot be filled in for you, the app saves a picture of the payment QR code so the bank can read it. On Android it is deleted after you say whether you paid; on iPhone you can delete it from Photos.</li>
 <li><strong>Face ID / fingerprint:</strong> to unlock the app, if you turn it on. Handled by your device; we never see biometric data.</li>
 <li><strong>Notifications:</strong> optional local spending summaries and reminders generated on your device, if you turn them on. No push notification servers are used.</li>
 <li><strong>Apple Wallet (FinanceKit, where available):</strong> to read your Wallet transactions so they can be logged. They stay on your device.</li>
